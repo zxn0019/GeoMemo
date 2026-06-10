@@ -1,0 +1,273 @@
+{
+  "token": "g9MuxYgZSW4WwGP8",
+  "type": "standard",
+  "mode": "standard",
+  "state": "finished",
+  "roundCount": 5,
+  "timeLimit": 0,
+  "forbidMoving": false,
+  "forbidZooming": false,
+  "forbidRotating": false,
+  "guessMapType": "roadmap",
+  "streakType": "countrystreak",
+  "map": "6951ff3fa62373278f494ce0",
+  "mapName": "Test Handpicked",
+  "panoramaProvider": 1,
+  "bounds": {
+    "min": {
+      "lat": 51.47955969296515,
+      "lng": 103.15974648484028
+    },
+    "max": {
+      "lat": 52.99113927111572,
+      "lng": 106.17595689168782
+    }
+  },
+  "round": 5,
+  "rounds": [
+    {
+      "lat": 51.89502032444176,
+      "lng": 106.17595689168782,
+      "panoId": null,
+      "heading": 41.404685974121094,
+      "pitch": 0,
+      "zoom": 0,
+      "streakLocationCode": "ru",
+      "startTime": "2026-06-10T04:57:50.6380000Z"
+    },
+    {
+      "lat": 51.61673511618255,
+      "lng": 105.50276710988926,
+      "panoId": null,
+      "heading": 59.10902786254883,
+      "pitch": 0,
+      "zoom": 0,
+      "streakLocationCode": "ru",
+      "startTime": "2026-06-10T04:57:55.8940000Z"
+    },
+    {
+      "lat": 52.99113927111572,
+      "lng": 103.15974648484028,
+      "panoId": null,
+      "heading": 129.41607666015625,
+      "pitch": 0,
+      "zoom": 0,
+      "streakLocationCode": "ru",
+      "startTime": "2026-06-10T04:58:00.7750000Z"
+    },
+    {
+      "lat": 51.788459512376285,
+      "lng": 103.77953306488332,
+      "panoId": null,
+      "heading": 37.24216842651367,
+      "pitch": 0,
+      "zoom": 0,
+      "streakLocationCode": "ru",
+      "startTime": "2026-06-10T04:58:08.7530000Z"
+    },
+    {
+      "lat": 51.47955969296515,
+      "lng": 104.34463047361,
+      "panoId": null,
+      "heading": 277.8044738769531,
+      "pitch": 0,
+      "zoom": 0,
+      "streakLocationCode": "ru",
+      "startTime": "2026-06-10T04:58:15.9420000Z"
+    }
+  ],
+  "player": {
+    "totalScore": {
+      "amount": "19078",
+      "unit": "points",
+      "percentage": 76.312
+    },
+    "totalDistance": {
+      "meters": {
+        "amount": "2943.1",
+        "unit": "km"
+      },
+      "miles": {
+        "amount": "1828.8",
+        "unit": "miles"
+      }
+    },
+    "totalDistanceInMeters": 2943100.65180324,
+    "totalStepsCount": 0,
+    "totalTime": 24,
+    "totalStreak": 0,
+    "guesses": [
+      {
+        "lat": 56.52770011690285,
+        "lng": 88.50549119709032,
+        "timedOut": false,
+        "timedOutWithGuess": false,
+        "skippedRound": false,
+        "roundScore": {
+          "amount": "2441",
+          "unit": "points",
+          "percentage": 48.82
+        },
+        "roundScoreInPercentage": 48.82,
+        "roundScoreInPoints": 2441,
+        "distance": {
+          "meters": {
+            "amount": "1254.6",
+            "unit": "km"
+          },
+          "miles": {
+            "amount": "779.5",
+            "unit": "miles"
+          }
+        },
+        "distanceInMeters": 1254557.9798619873,
+        "stepsCount": 0,
+        "streakLocationCode": null,
+        "time": 4
+      },
+      {
+        "lat": 38.30647500953135,
+        "lng": 110.13476770767156,
+        "timedOut": false,
+        "timedOutWithGuess": false,
+        "skippedRound": false,
+        "roundScore": {
+          "amount": "2094",
+          "unit": "points",
+          "percentage": 41.88
+        },
+        "roundScoreInPercentage": 41.88,
+        "roundScoreInPoints": 2094,
+        "distance": {
+          "meters": {
+            "amount": "1523.4",
+            "unit": "km"
+          },
+          "miles": {
+            "amount": "946.6",
+            "unit": "miles"
+          }
+        },
+        "distanceInMeters": 1523446.2078189722,
+        "stepsCount": 0,
+        "streakLocationCode": null,
+        "time": 4
+      },
+      {
+        "lat": 52.8425231526513,
+        "lng": 103.52441525637931,
+        "timedOut": false,
+        "timedOutWithGuess": false,
+        "skippedRound": false,
+        "roundScore": {
+          "amount": "4916",
+          "unit": "points",
+          "percentage": 98.32
+        },
+        "roundScoreInPercentage": 98.32,
+        "roundScoreInPoints": 4916,
+        "distance": {
+          "meters": {
+            "amount": "29.5",
+            "unit": "km"
+          },
+          "miles": {
+            "amount": "18.3",
+            "unit": "miles"
+          }
+        },
+        "distanceInMeters": 29510.928873995,
+        "stepsCount": 0,
+        "streakLocationCode": null,
+        "time": 7
+      },
+      {
+        "lat": 51.62476405553142,
+        "lng": 105.69970822512931,
+        "timedOut": false,
+        "timedOutWithGuess": false,
+        "skippedRound": false,
+        "roundScore": {
+          "amount": "4633",
+          "unit": "points",
+          "percentage": 92.66
+        },
+        "roundScoreInPercentage": 92.66,
+        "roundScoreInPoints": 4633,
+        "distance": {
+          "meters": {
+            "amount": "133.6",
+            "unit": "km"
+          },
+          "miles": {
+            "amount": "83",
+            "unit": "miles"
+          }
+        },
+        "distanceInMeters": 133554.1213282366,
+        "stepsCount": 0,
+        "streakLocationCode": null,
+        "time": 6
+      },
+      {
+        "lat": 51.481309258026336,
+        "lng": 104.31543088137931,
+        "timedOut": false,
+        "timedOutWithGuess": false,
+        "skippedRound": false,
+        "roundScore": {
+          "amount": "4994",
+          "unit": "points",
+          "percentage": 99.88
+        },
+        "roundScoreInPercentage": 99.88,
+        "roundScoreInPoints": 4994,
+        "distance": {
+          "meters": {
+            "amount": "2",
+            "unit": "km"
+          },
+          "miles": {
+            "amount": "1.3",
+            "unit": "miles"
+          }
+        },
+        "distanceInMeters": 2031.4139200491,
+        "stepsCount": 0,
+        "streakLocationCode": null,
+        "time": 3
+      }
+    ],
+    "isLeader": false,
+    "currentPosition": 0,
+    "pin": {
+      "url": "pin/89bd4f8abd309ca9c479cf00ece116d5.png",
+      "anchor": "center-center",
+      "isDefault": false
+    },
+    "newBadges": [],
+    "explorer": null,
+    "id": "5ec972d78e925d4dec0576cc",
+    "nick": "zxn",
+    "isVerified": false,
+    "flair": 0,
+    "club": {
+      "tag": "TXCN",
+      "clubId": "edfd140f-85ae-4d1f-aea6-026b6f2d0212",
+      "level": 18
+    },
+    "countryCode": "cn"
+  },
+  "progressChange": {
+    "xpProgressions": [],
+    "awardedXp": {
+      "totalAwardedXp": 0,
+      "xpAwards": []
+    },
+    "medal": 0,
+    "competitiveProgress": null,
+    "rankedSystemProgress": null,
+    "rankedTeamDuelsProgress": null,
+    "quickplayDuelsProgress": null
+  }
+}
